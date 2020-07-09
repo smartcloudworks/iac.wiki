@@ -1,4 +1,4 @@
-<strong>File Format</strong><br>
+<strong>File Naming Convention</strong><br>
 * cf_* - AWS CloudFormation<br>
 * tf_* - Terraform<br>
 <br>
